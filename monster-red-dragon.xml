@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster>
+    <name>Adult Red Dragon</name>
+    <size>H</size>
+    <type>dragon</type>
+    <alignment>chaotic evil</alignment>
+    <ac>19 (natural armor)</ac>
+    <hp>256 (19d12+133)</hp>
+    <speed>40 ft., climb 40 ft., fly 80 ft.</speed>
+    <str>27</str>
+    <dex>10</dex>
+    <con>25</con>
+    <int>16</int>
+    <wis>13</wis>
+    <cha>21</cha>
+    <save>Dex +6, Con +13, Wis +7, Cha +11</save>
+    <skill>Perception +13, Stealth +6</skill>
+    <immune>fire</immune>
+    <senses>blindsight 60 ft., darkvision 120 ft.</senses>
+    <passive>23</passive>
+    <languages>Common, Draconic</languages>
+    <cr>17</cr>
+    <trait>
+        <name>Legendary Resistance (3/Day)</name>
+        <text>If the dragon fails a saving throw, it can choose to succeed instead.</text>
+    </trait>
+    <action>
+        <name>Multiattack</name>
+        <text>The dragon can use its Frightful Presence. It then makes three attacks: one with its bite and two with its claws.</text>
+    </action>
+    <action>
+        <name>Bite</name>
+        <text>Melee Weapon Attack: +14 to hit, reach 10 ft., one target. Hit: 19 (2d10+8) piercing damage plus 7 (2d6) fire damage.</text>
+        <attack>Bite|14|2d10+8+2d6</attack>
+    </action>
+    <action>
+        <name>Fire Breath (Recharge 5-6)</name>
+        <text>The dragon exhales fire in a 60-foot cone. Each creature in that area must make a DC 21 Dexterity saving throw, taking 63 (18d6) fire damage on a failed save, or half as much damage on a successful one.</text>
+        <recharge>D5</recharge>
+        <attack>Fire Breath||18d6</attack>
+    </action>
+    <legendary>
+        <name>Legendary Actions (3/Turn)</name>
+        <text>The dragon can take 3 legendary actions, choosing from the options below. Only one legendary action option can be used at a time, and only at the end of another creature's turn. The dragon regains spent legendary actions at the start of its turn.</text>
+    </legendary>
+    <legendary>
+        <name>Wing Attack (Costs 2 Actions)</name>
+        <text>The dragon beats its wings. Each creature within 10 ft. of the dragon must succeed on a DC 22 Dexterity saving throw or take 15 (2d6+8) bludgeoning damage and be knocked prone. The dragon can then fly up to half its flying speed.</text>
+    </legendary>
+    <description>The odor of sulfur and pumice surrounds a red dragon, whose swept-back horns and spinal frill define its silhouette. Its beaked snout vents smoke at all times, and its eyes dance with flame when it is angry.</description>
+    <environment>hill, mountain</environment>
+</monster>
